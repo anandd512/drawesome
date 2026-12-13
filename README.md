@@ -2,16 +2,12 @@
 
 A fast, browser-based whiteboard for sketching diagrams, flowcharts, and wireframes — with smart connectors, magnetic alignment guides, and text-to-diagram generation. Built with React, TypeScript, and roughjs for that hand-drawn look.
 
-Live app: [anandd512.github.io/drawesome](https://anandd512.github.io/drawesome/) · The story: [ananddeshpande.in/projects/drawesome](https://ananddeshpande.in/projects/drawesome/)
+Live app: [anandd512.github.io/drawesome](https://anandd512.github.io/drawesome/) · The case study: [ananddeshpande.in/projects/drawesome](https://ananddeshpande.in/projects/drawesome/)
 
-![A hand-drawn flow diagram in Drawesome with the style panel open](docs/screenshots/canvas.png)
+![A hand-drawn style flow diagram in Drawesome, from Itch to Prototype to Real users, branching to Keep, Cut and Rethink, with the style panel open.](docs/screenshots/cover.webp)
 
-<details>
-<summary>Same diagram in the clean theme</summary>
-
-![The same diagram in the crisp clean theme](docs/screenshots/clean.png)
-
-</details>
+![The same diagram in Drawesome's clean theme with crisp lines.](docs/screenshots/clean.webp)
+<sub>Sketchy while you’re thinking, clean when you’re presenting. One toggle switches between them.</sub>
 
 ## Features
 
