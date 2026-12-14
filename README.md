@@ -16,11 +16,11 @@ Live app: [anandd512.github.io/drawesome](https://anandd512.github.io/drawesome/
 - **Magnetic snapping** — dotted alignment guides appear as edges and centers line up with nearby shapes.
 - **Auto-fitting labels** — double-click any shape to add a label that wraps across lines; the shape grows to fit. Align text to 9 positions.
 - **Quick-node spawning** — `Ctrl/Cmd + Arrow` spawns a connected shape in that direction.
-- **Text-to-diagram** — describe a flow (e.g. `Login -> Dashboard -> Logout`) and generate a diagram automatically.
+- **Text-to-diagram (optional AI)** — connect your own OpenAI-compatible model (Azure OpenAI works too) in Settings, then describe a flow (e.g. `Login -> Dashboard -> Logout`) to generate a diagram. The AI tools stay hidden until a model is connected.
 - **Images & hyperlinks** — insert or paste images; attach URLs to shapes.
 - **Sketch / clean themes** — toggle between a hand-drawn look and crisp lines.
 - **Presentation mode**, export/import scenes as JSON, undo/redo, zoom, and pan.
-- **Optional accounts & sync**: sign in with Google, Microsoft, or a one-time code sent to your email (no passwords) to keep your drawings in your account and open them on any device. Without signing in, everything works and drawings stay in your browser.
+- **Optional accounts & sync**: sign in with Microsoft or a one-time code sent to your email (no passwords) to keep your drawings in your account and open them on any device. Without signing in, everything works and drawings stay in your browser.
 
 ## Tech stack
 
@@ -74,16 +74,18 @@ src/
   components/
     Canvas.tsx       Canvas rendering + all pointer interactions
     Toolbar.tsx      Left-side tool palette
-    TopBar.tsx       Top bar: AI generate, zoom, theme, export/import
+    TopBar.tsx       Top bar: AI prompt (once a model is connected), zoom, theme, export/import
     StylePanel.tsx   Right-side style controls
+    AIPanel.tsx      AI diagram studio (text-to-diagram)
+    AISettingsPage.tsx Connect your own AI model
     GuideWizard.tsx  First-run walkthrough & help
     RecentsPanel.tsx Recent scenes (this browser + your account)
-    SignInDialog.tsx Google / Microsoft / email-code sign-in
+    SignInDialog.tsx Microsoft / email-code sign-in (Google supported, switched off)
     AccountMenu.tsx  Account menu, sync status, sign out
   lib/               Rendering, geometry, and diagram-parsing helpers
     cloud/           API client, sign-in flows, scene sync
 public/
-  auth-callback.html Return page for Google / Microsoft sign-in
+  auth-callback.html Return page for Microsoft sign-in
 backend/             Optional Azure Functions API + Bicep infrastructure
 ```
 
